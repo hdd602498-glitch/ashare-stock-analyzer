@@ -1,0 +1,9 @@
+# 炒股分析平台 —— 运行时依赖
+#
+# 安装：pip install -r requirements.txt
+#
+# 说明：服务端只用 Python 标准库（http.server），无需 flask/fastapi。
+# numpy 用于指标向量化计算，requests 用于东财/腾讯公开行情接口。
+
+numpy>=1.23
+requests>=2.28
